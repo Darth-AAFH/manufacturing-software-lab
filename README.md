@@ -1,6 +1,6 @@
 # Manufacturing Software Lab
 
-Four small Python and SQLite examples about problems I work on in electronics manufacturing. All station names, board IDs, events and evidence references in this repository are fictitious. The examples run locally using the Python standard library.
+Explore manufacturing software with synthetic inspection images, station reports and production events. [Run any of the 22 catalog demos](DEMOS.md) or follow the [Java agent through FastAPI and SQLite](https://github.com/Darth-AAFH/controlsoftware-demo). The four introductory commands below need only the Python standard library.
 
 ## Try a reinspection
 
@@ -26,6 +26,7 @@ The fixture contains two boards, four inspection passes and five component obser
 ## Run the tests
 
 ```shell
+python -m pip install -r requirements.txt
 python -m unittest -v
 ```
 
